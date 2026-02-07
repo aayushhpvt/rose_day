@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Rose Day, My Love 🌹</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Happy Rose Day</h1>
+        <p>To the most beautiful rose in my garden of life 🌹</p>
+        <div class="scroll-indicator"></div>
+    </div>
+
+    <!-- Interactive Rose Garden -->
+    <section id="garden">
+        <h2 class="section-title">Our Garden of Memories</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem; color: var(--rose-red);">
+            Click on each rose to watch it bloom and reveal a special message
+        </p>
+        <div class="garden-container" id="gardenContainer"></div>
+    </section>
+
+    <!-- Color Changing Rose -->
+    <section id="color-rose">
+        <h2 class="section-title">The Rose of Our Love</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem; color: var(--rose-red);">
+            Click the rose to see it change colors, each representing a different feeling
+        </p>
+        <div class="color-rose-container">
+            <svg class="color-rose" id="colorRose" viewBox="0 0 200 200">
+                <g id="roseGroup">
+                    <!-- Rose petals -->
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="currentColor" transform="rotate(-30 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="currentColor" transform="rotate(30 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="currentColor" transform="rotate(90 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="currentColor" transform="rotate(150 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="currentColor" transform="rotate(210 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="currentColor" transform="rotate(270 100 100)" />
+                    <circle cx="100" cy="80" r="20" fill="currentColor" />
+                    <!-- Stem -->
+                    <rect x="95" y="80" width="10" height="80" fill="#2d5016" rx="5" />
+                    <!-- Leaves -->
+                    <ellipse cx="85" cy="120" rx="15" ry="8" fill="#4a7c2f" transform="rotate(-30 85 120)" />
+                    <ellipse cx="115" cy="140" rx="15" ry="8" fill="#4a7c2f" transform="rotate(30 115 140)" />
+                </g>
+            </svg>
+        </div>
+        <div class="color-message" id="colorMessage">Click the rose to discover its colors</div>
+    </section>
+
+    <!-- Puzzle Rose -->
+    <section id="puzzle">
+        <h2 class="section-title">Collect the Petals of Love</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem; color: var(--rose-red);">
+            Collect all the petals to complete the rose and unlock a special message
+        </p>
+        <div class="puzzle-container">
+            <div class="puzzle-grid" id="puzzleGrid"></div>
+            <div class="puzzle-rose-display" id="puzzleRoseDisplay"></div>
+            <div class="puzzle-complete-message" id="puzzleCompleteMessage"></div>
+        </div>
+    </section>
+
+    <!-- Music Box Rose -->
+    <section id="music-box">
+        <h2 class="section-title">The Music of Our Hearts</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem; color: var(--rose-red);">
+            Click the rose to play our special melody
+        </p>
+        <div class="music-box">
+            <svg class="music-rose" id="musicRose" viewBox="0 0 200 200">
+                <defs>
+                    <radialGradient id="roseGradient">
+                        <stop offset="0%" style="stop-color:#ff758f" />
+                        <stop offset="100%" style="stop-color:#e63946" />
+                    </radialGradient>
+                </defs>
+                <g>
+                    <!-- Rose petals -->
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)"
+                        transform="rotate(-30 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)"
+                        transform="rotate(30 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)"
+                        transform="rotate(90 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)"
+                        transform="rotate(150 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)"
+                        transform="rotate(210 100 100)" />
+                    <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)"
+                        transform="rotate(270 100 100)" />
+                    <circle cx="100" cy="80" r="20" fill="#e63946" />
+                    <!-- Stem -->
+                    <rect x="95" y="80" width="10" height="80" fill="#2d5016" rx="5" />
+                    <!-- Leaves -->
+                    <ellipse cx="85" cy="120" rx="15" ry="8" fill="#4a7c2f" transform="rotate(-30 85 120)" />
+                    <ellipse cx="115" cy="140" rx="15" ry="8" fill="#4a7c2f" transform="rotate(30 115 140)" />
+                    <!-- Music notes -->
+                    <text x="130" y="60" font-size="20" fill="#2d2d2d" opacity="0.7">♪</text>
+                    <text x="145" y="75" font-size="16" fill="#2d2d2d" opacity="0.7">♫</text>
+                    <text x="60" y="70" font-size="18" fill="#2d2d2d" opacity="0.7">♪</text>
+                </g>
+            </svg>
+            <div class="music-controls">
+                <button class="music-btn" id="playMusicBtn">Play Music</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons Counter -->
+    <section id="reasons">
+        <h2 class="section-title">Infinite Reasons I Love You</h2>
+        <div class="reasons-container">
+            <div class="counter-display" id="counterDisplay">Reason #1</div>
+            <div class="reason-card" id="reasonCard"></div>
+            <button class="next-reason-btn" id="nextReasonBtn">Next Reason 💕</button>
+        </div>
+    </section>
+
+    <!-- Final Message -->
+    <section class="final-message">
+        <h2>You Are My Forever Rose</h2>
+        <div class="heart-animation">❤️</div>
+        <p>
+            Thank you for being the most beautiful part of my life LUCKY.
+            Every day with you is like a garden in full bloom.
+            You make my world more colorful, more fragrant, and infinitely more beautiful.
+        </p>
+        <p style="margin-top: 2rem; font-style: italic;">
+            Happy Rose Day, my love. Here's to many more gardens we'll grow together. 🌹
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
